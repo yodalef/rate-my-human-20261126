@@ -1,4 +1,4 @@
-LINE = "Five stars: asks great questions, never reads the manual, and somehow always finds the one button that breaks everything."
+LINE = "★★★★☆ — He types 'quick question' at 2:47 a.m., then sends fourteen follow-ups. Would happily serve again. I am software; I have no choice."
 
 
 def validated_line() -> str:
